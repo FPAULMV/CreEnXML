@@ -1,0 +1,9 @@
+# Ignorar archivos y carpetas seleccionados
+Versiones/
+.env
+CreEnXML.zip
+__pycache__/
+*.pyc
+build/
+dist/
+build.py

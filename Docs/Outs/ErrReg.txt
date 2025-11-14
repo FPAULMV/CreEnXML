@@ -1,0 +1,29 @@
+->2025-05-05 13:17:55:
+El XML NO es válido según el esquema XSD.->2025-05-05 13:18:12:
+El XML es válido según el esquema XSD.->2025-05-16 13:51:21:
+El XML es válido según el esquema XSD.->2025-05-30 14:20:15:
+El XML es válido según el esquema XSD.->2025-06-06 17:33:45:
+El XML es válido según el esquema XSD.->2025-06-13 12:04:14:
+El XML es válido según el esquema XSD.->2025-06-20 13:43:08:
+El XML es válido según el esquema XSD.->2025-06-27 14:04:18:
+El XML es válido según el esquema XSD.->2025-07-04 14:03:58:
+El XML es válido según el esquema XSD.->2025-07-11 14:03:29:
+El XML es válido según el esquema XSD.->2025-07-18 13:55:29:
+El XML es válido según el esquema XSD.->2025-07-25 14:28:27:
+El XML es válido según el esquema XSD.->2025-08-01 14:51:59:
+El XML es válido según el esquema XSD.->2025-08-08 15:35:19:
+El XML es válido según el esquema XSD.->2025-08-15 16:53:41:
+El XML es válido según el esquema XSD.->2025-08-22 14:00:51:
+El XML es válido según el esquema XSD.->2025-08-29 14:05:20:
+El XML es válido según el esquema XSD.->2025-09-05 14:09:01:
+El XML es válido según el esquema XSD.->2025-09-12 14:45:54:
+El XML es válido según el esquema XSD.->2025-09-19 13:40:42:
+El XML es válido según el esquema XSD.->2025-09-26 14:19:17:
+El XML es válido según el esquema XSD.->2025-10-10 12:07:09:
+El XML es válido según el esquema XSD.->2025-10-17 14:36:26:
+El XML es válido según el esquema XSD.->2025-10-24 12:04:32:
+El XML es válido según el esquema XSD.->2025-10-31 11:51:42:
+El XML es válido según el esquema XSD.->2025-11-07 12:05:21:
+El XML es válido según el esquema XSD.->2025-11-07 14:19:14:
+El XML es válido según el esquema XSD.->2025-11-07 15:35:21:
+El XML es válido según el esquema XSD.
